@@ -1,0 +1,18 @@
+=============  DATABASE SETUP WITH PRISMA =============
+1) This is the some dependcy related to prisma install it 
+    npm i prisma@latest @prisma/client@latest @prisma/config @prisma/adapter-pg pg
+
+2)This command is used to initiate the prisma  
+    npx prisma init
+    we used the Neon db 
+
+    we initiate the model for database in schema.prisma
+
+    after design model of database we make migration
+    npx prisma migrate dev --name init
+
+
+    after some implementation in prisma.service.ts we generate the prisma via 
+    npx prisma generate
+
+    
